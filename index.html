@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>電卓</title>
+</head>
+<body>
+    <input type = "text" id ="display" readonly>
+    <div class = "zero">
+        <button onclick = "四則演算を追加('[')">[</button>
+        <button onclick = "四則演算を追加(']')">]</button>
+        <button onclick = "クリア()">CS</button>
+    </div>
+    <div class = "first">
+        <button onclick = "数字を追加(1)">1</button>
+        <button onclick = "数字を追加(2)">2</button>
+        <button onclick = "数字を追加(3)">3</button>
+    </div>
+    <div class = "second">
+        <button onclick = "数字を追加(4)">4</button>
+        <button onclick = "数字を追加(5)">5</button>
+        <button onclick = "数字を追加(6)">6</button>
+    </div>
+    <div class = "third">
+        <button onclick = "数字を追加(7)">7</button>
+        <button onclick = "数字を追加(8)">8</button>
+        <button onclick = "数字を追加(9)">9</button>
+    </div>
+    <div class = "forth">
+        <button onclick = "数字を追加(0)">0</button>
+    </div>
+    <div class = "four operations">
+        <button onclick = "四則演算を追加('+')">+</button>
+        <button onclick = "四則演算を追加('-')">-</button>
+        <button onclick = "四則演算を追加('*')">*</button>
+        <button onclick = "四則演算を追加('/')">/</button>
+        <button onclick = "計算する()">=</button>
+    </div>
+    <script src="Main.js"></script>
+</body>
+</html>
